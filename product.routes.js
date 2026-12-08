@@ -17,6 +17,17 @@ router.get("/products/:brand", blockSpecialBrand, (request, response) => {
   response.json(filteredProducts);
 });
 
+router.get("/products/id/:id", (request, response) => {
+  const { id } = request.params;
+  const product = products.find((product) => product.id === Number(id));
+
+  if (!product) {
+    return response.status(404).json({ message: "Product not found" });
+  }
+
+  return response.json(product);
+});
+
 router.get("/productswitherror", (request, response) => {
   let err = new Error("processing error ");
   err.statusCode = 400;
