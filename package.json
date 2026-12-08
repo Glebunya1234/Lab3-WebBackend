@@ -15,5 +15,8 @@
     "url": "https://github.com/Glebunya1234/Lab3-WebBackend/issues"
   },
   "homepage": "https://github.com/Glebunya1234/Lab3-WebBackend#readme",
-  "description": ""
+  "description": "",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
